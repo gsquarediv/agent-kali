@@ -9,7 +9,7 @@ set -eux
 apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
   ca-certificates curl git ripgrep jq \
   chromium-headless-shell python3-minimal \
-  bash-completion less tealdeer
+  bash-completion less tealdeer vim tree
 tldr --update
 rm -rf /var/lib/apt/lists/*
 EOT
